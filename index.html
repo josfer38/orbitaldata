@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBITALDATA S.A.S. | Soluciones Tecnológicas</title>
+    
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <canvas id="networkCanvas"></canvas>
+
+    <header id="main-header">
+        <nav class="container navbar">
+            <div class="logo">
+                <img src="logo.png" alt="ORBITALDATA Logo" class="logo-img">
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Identidad</a></li>
+                <li><a href="#servicios">Soluciones</a></li>
+                <li><a href="#contacto" class="highlight">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="content-wrapper">
+            <div class="hero-logo-container">
+                <img src="favicon.png" alt="Icono Orbital" class="hero-icon floating">
+            </div>
+            <h1 class="glitch" data-text="FUTURO DIGITAL">INFRAESTRUCTURA & DATOS</h1>
+            <div class="cta-group">
+                <a href="#nosotros" class="btn btn-primary">Nuestra Identidad</a>
+                <a href="#contacto" class="btn btn-outline">Cotizar Proyecto</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section-padding alt-bg">
+        <div class="container">
+            <h2 class="section-title">Perfil Corporativo</h2>
+            
+            <div class="identity-intro glass-panel">
+                <p>
+                    <strong>ORBITALDATA S.A.S.</strong> es una sociedad comercial legalmente constituida bajo el régimen de las Leyes Colombianas (Ley 1258 de 2008). 
+                    Con domicilio principal en el <strong>Archipiélago de San Andrés, Providencia y Santa Catalina</strong>, operamos con una estructura 
+                    administrativa ágil diseñada para la ejecución de proyectos tecnológicos de alto impacto.
+                </p>
+            </div>
+
+            <div class="identity-grid">
+                <div class="id-card">
+                    <div class="id-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Misión Operativa</h3>
+                    <p>Desarrollar, comercializar e instalar soluciones integrales en tecnología y telecomunicaciones. Nuestro objetivo es cerrar la brecha digital mediante infraestructura robusta.</p>
+                </div>
+                <div class="id-card">
+                    <div class="id-icon"><i class="fas fa-infinity"></i></div>
+                    <h3>Proyección</h3>
+                    <p>Constituida con un término de duración <strong>indefinido</strong>, garantizamos a nuestros clientes y socios comerciales una relación estable y duradera.</p>
+                </div>
+                <div class="id-card">
+                    <div class="id-icon"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Cobertura Integral</h3>
+                    <p>Desde nuestra sede en el Edificio Salgado, tenemos la capacidad jurídica para establecer sucursales y ejecutar operaciones en todo el territorio nacional y extranjero.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Líneas de Negocio</h2>
+            <div class="grid-cards">
+                <div class="tech-card">
+                    <div class="icon-layer"><i class="fas fa-code"></i></div>
+                    <h3>Software & Datos</h3>
+                    <p>Consultoría TI, Inteligencia Artificial y Business Intelligence (BI) para la toma de decisiones estratégicas.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="icon-layer"><i class="fas fa-satellite-dish"></i></div>
+                    <h3>Telecomunicaciones</h3>
+                    <p>Conectividad satelital (VSAT) y terrestre. Venta de capacidad y mantenimiento de enlaces críticos.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="icon-layer"><i class="fas fa-network-wired"></i></div>
+                    <h3>Redes & Seguridad</h3>
+                    <p>Infraestructura LAN/WAN, Fibra Óptica, VPNs corporativas y sistemas de videovigilancia (CCTV).</p>
+                </div>
+                <div class="tech-card">
+                    <div class="icon-layer"><i class="fas fa-tools"></i></div>
+                    <h3>Soporte Técnico</h3>
+                    <p>Mantenimiento preventivo y correctivo especializado para servidores y equipos de cómputo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Centro de Operaciones</h2>
+            <div class="contact-wrapper glass-panel">
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <div>
+                            <h4>Sede Principal</h4>
+                            <p>Av 20 de Julio, Edificio Salgado, Apto 304<br>San Andrés Isla, Colombia.</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Contacto Digital</h4>
+                            <p>josfer38@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form id="contactForm" class="tech-form">
+                    <div class="input-group">
+                        <input type="text" id="nombre" name="nombre" required placeholder=" ">
+                        <label>Nombre / Razón Social</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label>Email Corporativo</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="mensaje" name="mensaje" required placeholder=" "></textarea>
+                        <label>Detalle del Requerimiento</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="ORBITALDATA" class="footer-logo-img">
+                </div>
+                <p class="footer-desc">
+                    Líderes en soluciones tecnológicas, conectividad VSAT y desarrollo de software en el Caribe Colombiano.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="#inicio"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                    <li><a href="#nosotros"><i class="fas fa-chevron-right"></i> Identidad</a></li>
+                    <li><a href="#servicios"><i class="fas fa-chevron-right"></i> Soluciones</a></li>
+                    <li><a href="#contacto"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Conéctate</h4>
+                <div class="social-links-vertical">
+                    <a href="https://facebook.com" target="_blank" class="social-item fb">
+                        <span class="icon-box"><i class="fab fa-facebook-f"></i></span>
+                        <span class="social-text">Facebook</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-item in">
+                        <span class="icon-box"><i class="fab fa-linkedin-in"></i></span>
+                        <span class="social-text">LinkedIn</span>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-item ig">
+                        <span class="icon-box"><i class="fab fa-instagram"></i></span>
+                        <span class="social-text">Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ORBITALDATA | NIT. En Trámite | San Andrés Isla, Colombia.</p>
+        </div>
+    </footer>
+
+    <script src="network-effect.js"></script>
+    <script src="interface.js"></script>
+    <script src="forms.js"></script>
+    <script src="responsive.js"></script>
+</body>
+</html>

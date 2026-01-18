@@ -1,0 +1,43 @@
+<?php
+// Configuración
+$destinatario = "josfer38@gmail.com";
+$asunto = "Nuevo Lead Web - ORBITALDATA S.A.S.";
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    
+    // Sanitización
+    $nombre = strip_tags(trim($_POST["nombre"]));
+    $email = filter_var(trim($_POST["email"]), FILTER_SANITIZE_EMAIL);
+    $mensaje = trim($_POST["mensaje"]);
+
+    // Validación básica
+    if (empty($nombre) || empty($mensaje) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        http_response_code(400);
+        echo "Datos incompletos.";
+        exit;
+    }
+
+    // Cuerpo del mensaje
+    $contenido = "Has recibido una solicitud de contacto:\n\n";
+    $contenido .= "Nombre/Empresa: $nombre\n";
+    $contenido .= "Email: $email\n\n";
+    $contenido .= "Requerimiento:\n$mensaje\n";
+
+    // Encabezados
+    $headers = "From: no-reply@orbitaldata.com\r\n";
+    $headers .= "Reply-To: $email\r\n";
+    $headers .= "X-Mailer: PHP/" . phpversion();
+
+    // Envío
+    if (mail($destinatario, $asunto, $contenido, $headers)) {
+        http_response_code(200);
+        echo "Enviado.";
+    } else {
+        http_response_code(500);
+        echo "Error del servidor.";
+    }
+} else {
+    http_response_code(403);
+    echo "Acceso denegado.";
+}
+?>
